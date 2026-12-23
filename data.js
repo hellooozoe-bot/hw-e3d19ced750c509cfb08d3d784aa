@@ -3337,5 +3337,6 @@ window.MATERIAL_ORDER = [
   "Enamel",
   "Glass",
   "Metal",
-  "Wood & Shell"
+  "Wood & Shell",
+  "Silicone"
 ];
