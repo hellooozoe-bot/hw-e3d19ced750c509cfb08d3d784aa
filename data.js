@@ -494,9 +494,9 @@ window.HOMEWARE_DATA = [
     "material": "Metal",
     "materialNote": "18/10 stainless steel & acrylic (1 place setting)",
     "qty": 3,
-    "desc": "Matched Sabre Paris cutlery set (spoon, fork, and knife) in warm honey-tan Teak wood-grain acrylic with three silver rivets and 18/10 stainless steel.",
+    "desc": "Matched Sabre Paris cutlery set (spoon, fork, and serrated knife) in warm walnut-brown Teak wood-grain handles with three silver rivets and 18/10 stainless steel.",
     "verifyNote": "",
-    "img": "images/item_020.webp?v=2",
+    "img": "images/item_020.webp?v=3",
     "roles": [
       "cutlery-set"
     ],
@@ -520,9 +520,9 @@ window.HOMEWARE_DATA = [
     "material": "Wood & Shell",
     "materialNote": "Colour-lacquered wood with natural wood tips (3 pairs)",
     "qty": 3,
-    "desc": "Yellow, teal and burgundy pencil-style chopstick pairs with natural unpainted wood tips.",
+    "desc": "Yellow, teal and burgundy sharpened-pencil chopstick pairs with matching coloured pencil tips on top and natural unpainted wood eating tips.",
     "verifyNote": "Confirm wood/bamboo vs resin.",
-    "img": "images/item_021.webp?v=2",
+    "img": "images/item_021.webp?v=3",
     "roles": [
       "chopsticks"
     ],
@@ -2332,6 +2332,85 @@ window.HOMEWARE_DATA = [
       "japanese",
       "brunch",
       "snacks"
+    ],
+    "unitCapacity": 1
+  },
+  {
+    "id": 89,
+    "brand": "Miffy",
+    "name": "Miffy silicone spatula",
+    "cat": "Utensils",
+    "material": "Silicone",
+    "materialNote": "Matte white silicone",
+    "qty": 1,
+    "desc": "All-white matte silicone spoon-spatula with an embossed minimalist Miffy face and oval hanging hole (© Mercis bv).",
+    "verifyNote": "",
+    "img": "images/item_089.webp",
+    "roles": [
+      "serving-utensil"
+    ],
+    "vibes": [
+      "neutral",
+      "character"
+    ],
+    "cuisines": [
+      "brunch",
+      "western",
+      "japanese",
+      "korean",
+      "snacks"
+    ],
+    "unitCapacity": 1
+  },
+  {
+    "id": 90,
+    "brand": "Dick Bruna",
+    "name": "Boris Bear silicone & wood ladle",
+    "cat": "Utensils",
+    "material": "Silicone",
+    "materialNote": "Brown silicone head with beechwood handle",
+    "qty": 1,
+    "desc": "Brown matte silicone scoop ladle shaped like Boris Bear with an embossed face and natural pale wood handle with hanging hole (© Mercis bv).",
+    "verifyNote": "",
+    "img": "images/item_090.webp",
+    "roles": [
+      "serving-utensil"
+    ],
+    "vibes": [
+      "rustic",
+      "character"
+    ],
+    "cuisines": [
+      "japanese",
+      "korean",
+      "chinese",
+      "western",
+      "brunch"
+    ],
+    "unitCapacity": 1
+  },
+  {
+    "id": 91,
+    "brand": "",
+    "name": "Dark wood ladle",
+    "cat": "Utensils",
+    "material": "Wood & Shell",
+    "materialNote": "Carved stained wood",
+    "qty": 1,
+    "desc": "Hand-carved dark reddish-brown wooden ladle / serving spoon with a wide shallow oval bowl and flat straight handle.",
+    "verifyNote": "",
+    "img": "images/item_091.webp",
+    "roles": [
+      "serving-utensil"
+    ],
+    "vibes": [
+      "rustic",
+      "neutral"
+    ],
+    "cuisines": [
+      "japanese",
+      "chinese",
+      "korean"
     ],
     "unitCapacity": 1
   }
