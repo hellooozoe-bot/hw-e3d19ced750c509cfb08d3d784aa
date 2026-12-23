@@ -2196,6 +2196,59 @@ window.HOMEWARE_DATA = [
       "korean"
     ],
     "unitCapacity": 1
+  },
+  {
+    "id": 84,
+    "brand": "Staub",
+    "name": "La Cocotte Round, Black (24 cm)",
+    "cat": "Cookware",
+    "material": "Enamel",
+    "materialNote": "Enameled cast iron, 24 cm (3.8 L / 4 qt), brass lid knob",
+    "qty": 1,
+    "desc": "Staub 24 cm round enameled cast iron cocotte in matte black (ref 40500-241-0 / 1102425) with flat self-basting lid, dual cast iron side handles, and brass lid knob.",
+    "verifyNote": "",
+    "img": "images/item_084.webp",
+    "roles": [
+      "cookware"
+    ],
+    "vibes": [
+      "neutral",
+      "rustic"
+    ],
+    "cuisines": [
+      "western",
+      "japanese",
+      "korean",
+      "chinese"
+    ],
+    "unitCapacity": 1
+  },
+  {
+    "id": 85,
+    "brand": "Ejiry",
+    "name": "Miffy Face Double-Handle Enamel Pot (18 cm)",
+    "cat": "Cookware",
+    "material": "Enamel",
+    "materialNote": "Enameled steel with glass lid, 18 cm",
+    "qty": 1,
+    "desc": "White enameled steel 18 cm double-handle pot featuring the minimalist Miffy face motif, stainless steel rim, and domed glass lid with matte black knob (bought from W Concept).",
+    "verifyNote": "Confirm exact W Concept style & capacity: Stockpot 18 cm (2.3 L) vs Hot pot 18 cm (1.5 L), and glass lid vs solid enamel lid.",
+    "img": "images/item_085.webp",
+    "roles": [
+      "cookware"
+    ],
+    "vibes": [
+      "character",
+      "enamel",
+      "neutral"
+    ],
+    "cuisines": [
+      "japanese",
+      "korean",
+      "chinese",
+      "western"
+    ],
+    "unitCapacity": 1
   }
 ];
 
