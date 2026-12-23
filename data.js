@@ -411,12 +411,12 @@ window.HOMEWARE_DATA = [
   {
     "id": 17,
     "brand": "Sabre Paris",
-    "name": "Bistrot Solid Chopsticks, Chocolate",
+    "name": "Chocolate Chopsticks",
     "cat": "Cutlery",
     "material": "Metal",
     "materialNote": "18/10 stainless steel & acrylic (1 pair)",
     "qty": 2,
-    "desc": "Pair of Sabre Paris Bistrot Solid chopsticks in Chocolate (1 pair = 2 sticks) with tapered 18/10 stainless steel shafts and smooth solid glossy chocolate brown acrylic handles with three silver rivets (paired with the wood-grain dessert set #020).",
+    "desc": "Pair of Sabre Paris chopsticks in Chocolate (1 pair = 2 sticks) with tapered 18/10 stainless steel shafts and smooth solid glossy chocolate brown acrylic handles with three silver rivets (paired with the Dark Brown set #020).",
     "verifyNote": "",
     "img": "images/item_017.webp?v=2",
     "roles": [
@@ -436,12 +436,12 @@ window.HOMEWARE_DATA = [
   {
     "id": 18,
     "brand": "Sabre Paris",
-    "name": "Bistrot Solid Chopsticks, Ivory",
+    "name": "Ivory Chopsticks",
     "cat": "Cutlery",
     "material": "Metal",
     "materialNote": "18/10 stainless steel & acrylic (1 pair)",
     "qty": 2,
-    "desc": "Pair of Sabre Paris Bistrot Solid chopsticks (1 pair = 2 sticks) with tapered 18/10 stainless steel shafts and ivory handles with three silver rivets.",
+    "desc": "Pair of Sabre Paris chopsticks in Ivory (1 pair = 2 sticks) with tapered 18/10 stainless steel shafts and ivory handles with three silver rivets.",
     "verifyNote": "",
     "img": "images/item_018.webp",
     "roles": [
@@ -462,12 +462,12 @@ window.HOMEWARE_DATA = [
   {
     "id": 19,
     "brand": "Sabre Paris",
-    "name": "Bistrot Solid Dessert Set, Ivory",
+    "name": "Ivory Set",
     "cat": "Cutlery",
     "material": "Metal",
-    "materialNote": "18/10 stainless steel & acrylic (1 dessert place setting)",
+    "materialNote": "18/10 stainless steel & acrylic (1 place setting)",
     "qty": 3,
-    "desc": "Matched dessert-size spoon (19 cm), dessert/salad fork (19 cm), and dessert knife (20 cm) in Ivory with three silver rivets and 18/10 stainless steel.",
+    "desc": "Matched Sabre Paris cutlery set (spoon, fork, and knife) in Ivory with three silver rivets and 18/10 stainless steel.",
     "verifyNote": "",
     "img": "images/item_019.webp",
     "roles": [
@@ -489,12 +489,12 @@ window.HOMEWARE_DATA = [
   {
     "id": 20,
     "brand": "Sabre Paris",
-    "name": "Bistrot Dessert Set, Dark Brown",
+    "name": "Dark Brown Set",
     "cat": "Cutlery",
     "material": "Metal",
-    "materialNote": "18/10 stainless steel & acrylic (1 dessert place setting)",
+    "materialNote": "18/10 stainless steel & acrylic (1 place setting)",
     "qty": 3,
-    "desc": "Matched dessert-size spoon (19 cm), dessert/salad fork (19 cm), and dessert knife (20 cm) in dark brown wood-grain with three silver rivets and 18/10 stainless steel.",
+    "desc": "Matched Sabre Paris cutlery set (spoon, fork, and knife) in dark brown wood-grain with three silver rivets and 18/10 stainless steel.",
     "verifyNote": "Verify exact handle shade (wood-grain dark brown, e.g. Teak or Tortoise).",
     "img": "images/item_020.webp",
     "roles": [
@@ -2145,12 +2145,12 @@ window.HOMEWARE_DATA = [
   {
     "id": 82,
     "brand": "Sabre Paris",
-    "name": "Bistrot Solid Dessert Set, Green Fern",
+    "name": "Green Fern Set",
     "cat": "Cutlery",
     "material": "Metal",
-    "materialNote": "18/10 stainless steel & acrylic (1 dessert place setting)",
+    "materialNote": "18/10 stainless steel & acrylic (1 place setting)",
     "qty": 3,
-    "desc": "Matching dessert spoon (19 cm), dessert/salad fork (19 cm), and dessert knife (20 cm) in Sabre Paris Bistrot Solid Green Fern (glossy olive-moss green acrylic handles with three visible silver rivets, 18/10 stainless steel).",
+    "desc": "Matched Sabre Paris cutlery set (spoon, fork, and knife) in Green Fern (glossy olive-moss green acrylic handles with three visible silver rivets, 18/10 stainless steel).",
     "verifyNote": "",
     "img": "images/item_082.webp?v=2",
     "roles": [
@@ -2172,12 +2172,12 @@ window.HOMEWARE_DATA = [
   {
     "id": 83,
     "brand": "Sabre Paris",
-    "name": "Bistrot Solid Chopsticks, Green Fern",
+    "name": "Green Fern Chopsticks",
     "cat": "Cutlery",
     "material": "Metal",
     "materialNote": "18/10 stainless steel & acrylic (1 pair)",
     "qty": 2,
-    "desc": "Pair of Sabre Paris Bistrot Solid chopsticks in Green Fern (1 pair = 2 sticks; stainless steel tapered tips, glossy olive-moss green acrylic handles with three silver rivets).",
+    "desc": "Pair of Sabre Paris chopsticks in Green Fern (1 pair = 2 sticks; stainless steel tapered tips, glossy olive-moss green acrylic handles with three silver rivets).",
     "verifyNote": "",
     "img": "images/item_083.webp?v=2",
     "roles": [
