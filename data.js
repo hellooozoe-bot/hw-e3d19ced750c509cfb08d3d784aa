@@ -755,7 +755,7 @@ window.HOMEWARE_DATA = [
     "qty": 1,
     "desc": "Round cream mug with brown botanical brushwork.",
     "verifyNote": "",
-    "img": "images/item_030.webp",
+    "img": "images/item_030.webp?v=2",
     "roles": [
       "mug"
     ],
@@ -806,7 +806,7 @@ window.HOMEWARE_DATA = [
     "qty": 1,
     "desc": "Blush-pink organic-shaped cup.",
     "verifyNote": "",
-    "img": "images/item_032.webp",
+    "img": "images/item_032.webp?v=2",
     "roles": [
       "mug"
     ],
@@ -850,14 +850,14 @@ window.HOMEWARE_DATA = [
   {
     "id": 34,
     "brand": "",
-    "name": "White illustrated ceramic cup",
+    "name": "White sculpted-face cup",
     "cat": "Cups",
     "material": "Ceramic",
-    "materialNote": "Illustrated ceramic",
+    "materialNote": "Sculpted ceramic with hand-painted blush band",
     "qty": 1,
-    "desc": "White tumbler with colourful abstract details.",
+    "desc": "Off-white handleless tumbler with a soft blush-pink band of coral-red, mustard-yellow and olive dots, and a sculpted raised face (rounded nose, eyes and small mouth) on the front.",
     "verifyNote": "",
-    "img": "images/item_034.webp",
+    "img": "images/item_034.webp?v=2",
     "roles": [
       "cup"
     ],
@@ -884,7 +884,7 @@ window.HOMEWARE_DATA = [
     "qty": 1,
     "desc": "Sage ceramic tumbler with painterly marks.",
     "verifyNote": "",
-    "img": "images/item_035.webp",
+    "img": "images/item_035.webp?v=2",
     "roles": [
       "cup"
     ],
@@ -909,7 +909,7 @@ window.HOMEWARE_DATA = [
     "qty": 1,
     "desc": "Amber glass with stacked bubble profile.",
     "verifyNote": "",
-    "img": "images/item_036.webp",
+    "img": "images/item_036.webp?v=2",
     "roles": [
       "glass",
       "cup"
@@ -938,7 +938,7 @@ window.HOMEWARE_DATA = [
     "qty": 1,
     "desc": "Pale lilac glass with stacked bubble profile.",
     "verifyNote": "",
-    "img": "images/item_037.webp",
+    "img": "images/item_037.webp?v=2",
     "roles": [
       "glass",
       "cup"
@@ -966,7 +966,7 @@ window.HOMEWARE_DATA = [
     "qty": 1,
     "desc": "Small handmade-style cup with blue and purple glaze.",
     "verifyNote": "",
-    "img": "images/item_038.webp",
+    "img": "images/item_038.webp?v=2",
     "roles": [
       "cup"
     ],
