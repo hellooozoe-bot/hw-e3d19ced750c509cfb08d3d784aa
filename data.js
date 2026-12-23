@@ -1639,18 +1639,17 @@ window.HOMEWARE_DATA = [
   {
     "id": 64,
     "brand": "Crow Canyon Home",
-    "name": "D17 Cereal Bowl, Baby Blue Marble",
+    "name": "D02 Yogurt Bowl, Baby Blue Marble",
     "cat": "Bowls & plates",
     "material": "Enamel",
     "materialNote": "Porcelain enamel on steel",
     "qty": 1,
-    "desc": "Enamel cereal bowl (D17 style: 6.25\" / ~15–16 cm, 20 oz / ~560 ml) in pale blue / Baby Blue Marble splatter.",
-    "verifyNote": "Confirm Baby Blue Marble vs Blue Marble & bowl size (D17 cereal vs D18 salad).",
+    "desc": "Enamel yogurt bowl (Crow Canyon KR name: D02 Yogurt Bowl; US name: Small Footed Bowl — 13 cm / 5.25\" diameter × ~6.4 cm / 2.5\" high, ~470 ml / 14–16 oz) in Baby Blue Marble splatter.",
+    "verifyNote": "Confirm Baby Blue Marble vs Blue Marble.",
     "img": "images/item_064.webp",
     "roles": [
       "main-bowl",
-      "soup-bowl",
-      "noodle-bowl"
+      "soup-bowl"
     ],
     "vibes": [
       "splatter",
@@ -1674,8 +1673,8 @@ window.HOMEWARE_DATA = [
     "material": "Enamel",
     "materialNote": "Porcelain enamel on steel",
     "qty": 1,
-    "desc": "Enamel cereal bowl (D17 style: 6.25\" / ~15–16 cm, 20 oz / ~560 ml) in Burgundy & Cream splatter.",
-    "verifyNote": "Confirm Burgundy & Cream vs Red & bowl size (D17 cereal vs D18 salad).",
+    "desc": "Enamel cereal bowl (D17: 6.25\" / ~15.9 cm diameter × 2.5\" high, 20 oz / ~590 ml) in Burgundy & Cream splatter.",
+    "verifyNote": "Confirm Burgundy & Cream vs Red.",
     "img": "images/item_065.webp",
     "roles": [
       "main-bowl",
@@ -1703,8 +1702,8 @@ window.HOMEWARE_DATA = [
     "material": "Enamel",
     "materialNote": "Porcelain enamel on steel",
     "qty": 1,
-    "desc": "Enamel cereal bowl (~6.25\" / 15–16 cm, 20 oz / ~560 ml) in Green Mustard Yellow (matching SP11 mug).",
-    "verifyNote": "Confirm bowl size (D17/SP17 cereal vs salad bowl).",
+    "desc": "Enamel cereal bowl (SP17 Korea-exclusive Sparkle collection: ~15–15.9 cm / 6.25\" diameter × 2.5\" high, ~560–590 ml / 20 oz) in Green Mustard Yellow (matching SP11 mug).",
+    "verifyNote": "",
     "img": "images/item_066.webp",
     "roles": [
       "main-bowl",
@@ -1727,18 +1726,17 @@ window.HOMEWARE_DATA = [
   {
     "id": 67,
     "brand": "Crow Canyon Home",
-    "name": "D17 Cereal Bowl, Mint Marble",
+    "name": "D02 Yogurt Bowl, Mint Marble",
     "cat": "Bowls & plates",
     "material": "Enamel",
     "materialNote": "Porcelain enamel on steel",
     "qty": 1,
-    "desc": "Enamel cereal bowl (D17 style: 6.25\" / ~15–16 cm, 20 oz / ~560 ml) in pale sage / Mint Marble (Light Green Marble) splatter.",
-    "verifyNote": "Confirm Mint Marble / Light Green Marble & bowl size.",
+    "desc": "Enamel yogurt bowl (Crow Canyon KR name: D02 Yogurt Bowl; US name: Small Footed Bowl — 13 cm / 5.25\" diameter × ~6.4 cm / 2.5\" high, ~470 ml / 14–16 oz) in Mint Marble (Light Green Marble) splatter.",
+    "verifyNote": "Confirm Mint Marble / Light Green Marble.",
     "img": "images/item_067.webp",
     "roles": [
       "main-bowl",
-      "soup-bowl",
-      "noodle-bowl"
+      "soup-bowl"
     ],
     "vibes": [
       "splatter",
