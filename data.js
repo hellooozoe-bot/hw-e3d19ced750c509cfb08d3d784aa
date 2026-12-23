@@ -1,4 +1,4 @@
-// Homeware visual inventory dataset (83 entries, 113 pieces)
+// Homeware visual inventory dataset (88 entries, 118 pieces)
 // Internal matching metadata (roles, vibes, cuisines) is kept strictly behind the scenes.
 window.HOMEWARE_DATA = [
   {
@@ -695,14 +695,14 @@ window.HOMEWARE_DATA = [
   },
   {
     "id": 28,
-    "brand": "",
-    "name": "Floral rests",
+    "brand": "Studio M'",
+    "name": "Hanaemi Chopstick Rests (2)",
     "cat": "Chopstick rests",
     "material": "Ceramic",
     "materialNote": "Glazed ceramic",
     "qty": 2,
-    "desc": "Pink and charcoal flower rests.",
-    "verifyNote": "",
+    "desc": "Two Studio M' (Marumitsu Poterie) Hanaemi chopstick rests: a dark grey-blue bellflower (桔梗) and a pale pink cherry blossom (櫻花).",
+    "verifyNote": "Appears to be Bellflower (桔梗) & Cherry Blossom (櫻花) — confirm exact colour names.",
     "img": "images/item_028.webp",
     "roles": [
       "chopstick-rest"
@@ -1160,13 +1160,13 @@ window.HOMEWARE_DATA = [
   },
   {
     "id": 46,
-    "brand": "",
-    "name": "White handled colander",
+    "brand": "Studio M'",
+    "name": "Berry Bowl, White",
     "cat": "Cookware",
     "material": "Ceramic",
     "materialNote": "Glazed white ceramic",
     "qty": 1,
-    "desc": "White perforated ceramic colander.",
+    "desc": "Studio M' (Marumitsu Poterie) Berry Bowl in white glazed ceramic (about 203 × 161 × 58 mm), with twin loop handles and concentric drainage holes.",
     "verifyNote": "",
     "img": "images/item_046.webp",
     "roles": [
@@ -1369,13 +1369,13 @@ window.HOMEWARE_DATA = [
   },
   {
     "id": 54,
-    "brand": "",
-    "name": "Floral scalloped serving dish",
+    "brand": "Studio M'",
+    "name": "Mignardises Plate S, White",
     "cat": "Small plates",
     "material": "Ceramic",
     "materialNote": "Scalloped glazed ceramic",
     "qty": 1,
-    "desc": "Scalloped white dish with blue and yellow flower motifs.",
+    "desc": "Studio M' (Marumitsu Poterie) Mignardises Plate S in white porcelain (195 × 148 × 24 mm), with a softly scalloped rim and copperplate-printed blue bellflowers and yellow freesias.",
     "verifyNote": "",
     "img": "images/item_054.webp",
     "roles": [
@@ -1425,13 +1425,13 @@ window.HOMEWARE_DATA = [
   },
   {
     "id": 56,
-    "brand": "",
-    "name": "White blue-yellow floral oval platter",
+    "brand": "Studio M'",
+    "name": "Mignardises Plate L, White",
     "cat": "Serving platters",
     "material": "Ceramic",
     "materialNote": "Scalloped glazed ceramic",
     "qty": 1,
-    "desc": "Large scalloped white platter with delicate flowers.",
+    "desc": "Studio M' (Marumitsu Poterie) Mignardises Plate L in white porcelain (276 × 212 × 33 mm), an oval serving plate with a softly scalloped rim and copperplate-printed blue bellflowers and yellow freesias.",
     "verifyNote": "",
     "img": "images/item_056.webp",
     "roles": [
@@ -2247,6 +2247,87 @@ window.HOMEWARE_DATA = [
       "korean",
       "chinese",
       "western"
+    ],
+    "unitCapacity": 1
+  },
+  {
+    "id": 86,
+    "brand": "",
+    "name": "Ballet shoes dipping dish",
+    "cat": "Small bowls",
+    "material": "Ceramic",
+    "materialNote": "Hand-painted glazed ceramic",
+    "qty": 1,
+    "desc": "Small handmade cream-white dipping dish with a softly wavy rim and hand-painted coral-red ballet pointe shoes with tied ribbons.",
+    "verifyNote": "",
+    "img": "images/item_086.webp",
+    "roles": [
+      "dipping-dish"
+    ],
+    "vibes": [
+      "character",
+      "pastel",
+      "neutral"
+    ],
+    "cuisines": [
+      "tea",
+      "snacks",
+      "brunch",
+      "japanese"
+    ],
+    "unitCapacity": 1
+  },
+  {
+    "id": 87,
+    "brand": "",
+    "name": "Sheep illustration cup",
+    "cat": "Cups",
+    "material": "Ceramic",
+    "materialNote": "Hand-painted handmade ceramic",
+    "qty": 1,
+    "desc": "Small handmade cream-white cup with softly pinched walls and a tilted pale-blue sheep with a pink face.",
+    "verifyNote": "",
+    "img": "images/item_087.webp",
+    "roles": [
+      "cup"
+    ],
+    "vibes": [
+      "character",
+      "pastel",
+      "blue-white"
+    ],
+    "cuisines": [
+      "tea",
+      "japanese",
+      "brunch",
+      "snacks"
+    ],
+    "unitCapacity": 1
+  },
+  {
+    "id": 88,
+    "brand": "",
+    "name": "Dragon illustration cup",
+    "cat": "Cups",
+    "material": "Ceramic",
+    "materialNote": "Hand-painted handmade ceramic",
+    "qty": 1,
+    "desc": "Small handmade cream-white cup with softly pinched walls and a cute pale mint-blue dragon with golden horns.",
+    "verifyNote": "",
+    "img": "images/item_088.webp",
+    "roles": [
+      "cup"
+    ],
+    "vibes": [
+      "character",
+      "pastel",
+      "blue-white"
+    ],
+    "cuisines": [
+      "tea",
+      "japanese",
+      "brunch",
+      "snacks"
     ],
     "unitCapacity": 1
   }
