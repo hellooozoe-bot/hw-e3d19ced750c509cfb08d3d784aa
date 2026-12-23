@@ -664,7 +664,7 @@
         name: "Full-size dinner plates",
         owned: dinnerPlates,
         target: pax,
-        note: "4 individual styles (#058–#061); plus " + splatterPlates + " Crow Canyon 8" flat salad plates (#062–#063).",
+        note: "4 individual styles (#058–#061); plus " + splatterPlates + " Crow Canyon 8″ flat salad plates (#062–#063).",
       },
       {
         name: "Side & dessert plates",
@@ -740,7 +740,7 @@
     if (dinnerPlates < pax) {
       priorityGaps.push("<strong>Dinner plates (short " + (pax - dinnerPlates) + "):</strong> Only 4 full-size plates, all different styles (and #058 appears brushed metal). A cohesive set of " + pax + " neutral 26–27 cm stoneware dinner plates would immediately anchor hosting.");
     } else {
-      priorityGaps.push("<strong>Cohesive dinner plates:</strong> You have 4 individual plates (plus 2 Crow Canyon 8" plates), so " + pax + " guests are covered in mix-and-match — a matched neutral set is optional if you want uniform plating.");
+      priorityGaps.push("<strong>Cohesive dinner plates:</strong> You have 4 individual plates (plus 2 Crow Canyon 8″ plates), so " + pax + " guests are covered in mix-and-match — a matched neutral set is optional if you want uniform plating.");
     }
     if (cutlerySets < pax) {
       priorityGaps.push("<strong>Cutlery place settings (short " + (pax - cutlerySets) + "):</strong> You now have 3 matched Sabre Paris Bistrot dessert sets (Ivory, Dark Brown, Green Fern). Adding " + (pax - cutlerySets) + " more Sabre Bistrot set(s) completes a cohesive table of " + pax + ".");
