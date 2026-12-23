@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>The Homeware Edit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a href="#collection" class="wordmark" data-tab="collection">The Homeware Edit</a>
+      <nav class="main-nav" aria-label="Primary">
+        <button class="nav-link is-active" data-tab="collection">Collection</button>
+        <button class="nav-link" data-tab="mix">Mix &amp; Match</button>
+        <button class="nav-link" data-tab="sets">Hosting Sets</button>
+        <button class="nav-link" data-tab="gaps">Gaps</button>
+        <button class="nav-link" data-tab="index">Index</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <!-- TAB 1: COLLECTION (SHOPFRONT) -->
+    <section id="view-collection" class="view is-active" aria-label="Collection">
+      <div class="editorial-intro">
+        <p class="intro-line">Objects for a home of two, arranged for gatherings of two, four, and six.</p>
+        <p class="intro-meta" id="collection-meta"></p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="cat-strip" id="cat-strip" role="tablist" aria-label="Categories"></div>
+        <button class="filter-toggle" id="filter-toggle" aria-expanded="false" aria-controls="filter-drawer">Filter +</button>
+      </div>
+
+      <div class="filter-drawer" id="filter-drawer" hidden>
+        <div class="drawer-field">
+          <label for="search-input">Search</label>
+          <input id="search-input" type="search" placeholder="Name, brand, material, or #" autocomplete="off" />
+        </div>
+        <div class="drawer-field">
+          <label>Material</label>
+          <div class="material-strip" id="material-strip"></div>
+        </div>
+        <div class="drawer-field drawer-sort">
+          <label for="sort-select">Sort</label>
+          <select id="sort-select">
+            <option value="category">Category</option>
+            <option value="id">Item #</option>
+            <option value="name">Name</option>
+            <option value="qty">Quantity (high–low)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="results-line" id="results-line"></div>
+      <div class="lookbook-grid" id="lookbook-grid"></div>
+    </section>
+
+    <!-- TAB 2: MIX & MATCH -->
+    <section id="view-mix" class="view" aria-label="Mix and Match" hidden>
+      <div class="editorial-intro">
+        <p class="intro-line">Compose a table by guest count and cuisine from what is already on the shelf.</p>
+      </div>
+
+      <div class="mix-controls">
+        <div class="control-block">
+          <span class="control-label">Guests</span>
+          <div class="text-toggle-group" id="mix-pax-group">
+            <button class="text-toggle" data-pax="2">2</button>
+            <button class="text-toggle is-active" data-pax="4">4</button>
+            <button class="text-toggle" data-pax="6">6</button>
+          </div>
+        </div>
+
+        <div class="control-block control-wide">
+          <span class="control-label">Cuisine</span>
+          <div class="text-toggle-group wrap" id="mix-cuisine-group">
+            <button class="text-toggle is-active" data-cuisine="japanese">Japanese / Izakaya</button>
+            <button class="text-toggle" data-cuisine="chinese">Chinese / Family-Style</button>
+            <button class="text-toggle" data-cuisine="korean">Korean / Banchan</button>
+            <button class="text-toggle" data-cuisine="western">Western / Pasta &amp; Mains</button>
+            <button class="text-toggle" data-cuisine="brunch">Brunch / Café</button>
+            <button class="text-toggle" data-cuisine="tea">Afternoon Tea &amp; Dessert</button>
+            <button class="text-toggle" data-cuisine="snacks">Snacks &amp; Sharing</button>
+          </div>
+        </div>
+
+        <div class="control-row">
+          <div class="drawer-field">
+            <label for="mix-dish-input">Dish or keyword (optional)</label>
+            <input id="mix-dish-input" type="search" placeholder="e.g. ramen, sushi, pasta, dim sum, matcha, steak" autocomplete="off" />
+          </div>
+          <div class="drawer-field">
+            <label for="mix-vibe-select">Mood (optional)</label>
+            <select id="mix-vibe-select">
+              <option value="any">Any mood</option>
+              <option value="splatter">Playful &amp; Splatter</option>
+              <option value="rustic">Rustic &amp; Earthy</option>
+              <option value="floral">Floral &amp; Classic</option>
+              <option value="blue-white">Blue &amp; White</option>
+              <option value="pastel">Pastel &amp; Soft</option>
+              <option value="neutral">Minimal Neutral</option>
+            </select>
+          </div>
+          <div class="mix-actions">
+            <button class="quiet-btn" id="mix-shuffle">Shuffle</button>
+            <button class="quiet-btn" id="mix-copy">Copy list</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="mix-output"></div>
+    </section>
+
+    <!-- TAB 3: HOSTING SETS -->
+    <section id="view-sets" class="view" aria-label="Hosting Sets" hidden>
+      <div class="editorial-intro">
+        <p class="intro-line">Curated mini collections paired from the existing shelf, for tables of two, four, and six.</p>
+      </div>
+      <div class="sub-strip" id="sets-pax-strip">
+        <button class="text-toggle is-active" data-set-pax="all">All</button>
+        <button class="text-toggle" data-set-pax="2">For 2</button>
+        <button class="text-toggle" data-set-pax="4">For 4</button>
+        <button class="text-toggle" data-set-pax="6">For 6</button>
+      </div>
+      <div id="sets-container"></div>
+    </section>
+
+    <!-- TAB 4: GAPS -->
+    <section id="view-gaps" class="view" aria-label="Collection Gaps" hidden>
+      <div class="editorial-intro">
+        <p class="intro-line">What the shelf already covers well, and where a few considered additions would ease hosting.</p>
+      </div>
+      <div class="sub-strip" id="gaps-pax-strip">
+        <button class="text-toggle" data-gap-pax="2">For 2</button>
+        <button class="text-toggle" data-gap-pax="4">For 4</button>
+        <button class="text-toggle is-active" data-gap-pax="6">For 6</button>
+      </div>
+      <div id="gaps-container"></div>
+    </section>
+
+    <!-- TAB 5: INDEX (FULL LIST) -->
+    <section id="view-index" class="view" aria-label="Full Index" hidden>
+      <div class="editorial-intro index-header">
+        <p class="intro-line">Complete catalogue index.</p>
+        <button class="quiet-btn" id="export-csv-btn">Export CSV</button>
+      </div>
+      <div class="index-toolbar">
+        <input id="index-search" type="search" placeholder="Filter index..." autocomplete="off" />
+        <select id="index-cat"></select>
+        <select id="index-mat"></select>
+      </div>
+      <div class="index-table-wrap">
+        <table class="index-table">
+          <thead>
+            <tr>
+              <th></th>
+              <th>#</th>
+              <th>Object</th>
+              <th>Brand</th>
+              <th>Category</th>
+              <th>Material</th>
+              <th class="num">Qty</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody id="index-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Inventory v2 · Studio illustrations referenced from November 2026 collection notes · Details marked for review should be confirmed.</p>
+  </footer>
+
+  <!-- QUICK-VIEW MODAL -->
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <div class="modal-sheet" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close">Close</button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modal-img" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <div class="modal-eyebrow" id="modal-eyebrow"></div>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <dl class="modal-rows" id="modal-rows"></dl>
+          <div class="modal-nav">
+            <button class="quiet-btn" id="modal-prev">← Prev</button>
+            <button class="quiet-btn" id="modal-next">Next →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
