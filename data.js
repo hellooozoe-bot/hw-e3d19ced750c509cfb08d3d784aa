@@ -546,7 +546,7 @@ window.HOMEWARE_DATA = [
     "material": "Ceramic",
     "materialNote": "Glazed ceramic",
     "qty": 2,
-    "desc": "One spotted and one tan dog.",
+    "desc": "One spotted and one tan dog chopstick rest (from Busan).",
     "verifyNote": "",
     "img": "images/item_022.webp",
     "roles": [
@@ -566,14 +566,14 @@ window.HOMEWARE_DATA = [
   {
     "id": 23,
     "brand": "",
-    "name": "Fish-shaped brown rests",
+    "name": "Brown duck chopstick rests",
     "cat": "Chopstick rests",
     "material": "Glass",
-    "materialNote": "Translucent brown glass",
+    "materialNote": "Translucent smoky brown horn-style or glass",
     "qty": 2,
-    "desc": "Two dark brown fish rests.",
-    "verifyNote": "Confirm glass vs glazed ceramic.",
-    "img": "images/item_023.webp",
+    "desc": "Two carved grey-brown duck chopstick rests with white-highlighted wings and tails (from Sapa).",
+    "verifyNote": "Confirm material (carved horn vs resin vs glass).",
+    "img": "images/item_023.webp?v=2",
     "roles": [
       "chopstick-rest"
     ],
@@ -617,13 +617,13 @@ window.HOMEWARE_DATA = [
   {
     "id": 25,
     "brand": "",
-    "name": "Small wooden and white rests",
+    "name": "Miffy chopstick rests",
     "cat": "Chopstick rests",
     "material": "Wood & Shell",
     "materialNote": "Carved wood & matte white rest",
     "qty": 2,
-    "desc": "One wood and one white sculptural rest.",
-    "verifyNote": "Confirm material of white bunny rest.",
+    "desc": "One wooden and one matte white Miffy chopstick rest (from Otaru).",
+    "verifyNote": "Confirm material of white Miffy rest.",
     "img": "images/item_025.webp",
     "roles": [
       "chopstick-rest"
@@ -643,12 +643,12 @@ window.HOMEWARE_DATA = [
   {
     "id": 26,
     "brand": "",
-    "name": "Black bird rests",
+    "name": "Penguin chopstick rests",
     "cat": "Chopstick rests",
     "material": "Ceramic",
     "materialNote": "Glossy black glazed ceramic",
     "qty": 2,
-    "desc": "Two glossy black birds.",
+    "desc": "Two glossy black penguin chopstick rests (from Fukuoka).",
     "verifyNote": "",
     "img": "images/item_026.webp",
     "roles": [
@@ -674,7 +674,7 @@ window.HOMEWARE_DATA = [
     "material": "Glass",
     "materialNote": "Lampwork art glass",
     "qty": 2,
-    "desc": "Yellow and blue candy rests.",
+    "desc": "Yellow and blue lampwork glass candy chopstick rests (from Venice).",
     "verifyNote": "",
     "img": "images/item_027.webp",
     "roles": [
@@ -727,7 +727,7 @@ window.HOMEWARE_DATA = [
     "material": "Ceramic",
     "materialNote": "Matte bisque-finish ceramic",
     "qty": 2,
-    "desc": "Two beige fish-shaped rests.",
+    "desc": "Two beige taiyaki fish-shaped chopstick rests (from Sapporo).",
     "verifyNote": "",
     "img": "images/item_029.webp",
     "roles": [
