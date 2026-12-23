@@ -2152,9 +2152,9 @@ window.HOMEWARE_DATA = [
     "material": "Metal",
     "materialNote": "18/10 stainless steel & acrylic (1 dessert place setting)",
     "qty": 3,
-    "desc": "Matching dessert spoon (19 cm), dessert/salad fork (19 cm), and dessert knife (20 cm) in Sabre Paris Bistrot Solid Green Fern (glossy green acrylic handles with three visible silver rivets, 18/10 stainless steel).",
+    "desc": "Matching dessert spoon (19 cm), dessert/salad fork (19 cm), and dessert knife (20 cm) in Sabre Paris Bistrot Solid Green Fern (glossy olive-moss green acrylic handles with three visible silver rivets, 18/10 stainless steel).",
     "verifyNote": "",
-    "img": "images/item_082.webp",
+    "img": "images/item_082.webp?v=2",
     "roles": [
       "cutlery-set"
     ],
@@ -2179,9 +2179,9 @@ window.HOMEWARE_DATA = [
     "material": "Metal",
     "materialNote": "18/10 stainless steel & acrylic (1 pair)",
     "qty": 2,
-    "desc": "Pair of Sabre Paris Bistrot Solid chopsticks in Green Fern (1 pair = 2 sticks; stainless steel tapered tips, glossy green acrylic handles with three silver rivets).",
+    "desc": "Pair of Sabre Paris Bistrot Solid chopsticks in Green Fern (1 pair = 2 sticks; stainless steel tapered tips, glossy olive-moss green acrylic handles with three silver rivets).",
     "verifyNote": "",
-    "img": "images/item_083.webp",
+    "img": "images/item_083.webp?v=2",
     "roles": [
       "chopsticks"
     ],
