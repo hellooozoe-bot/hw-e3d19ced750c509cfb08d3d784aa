@@ -127,7 +127,7 @@
       if (state.cat !== "All" && it.cat !== state.cat) return false;
       if (state.mat !== "All" && it.material !== state.mat) return false;
       if (q) {
-        const hay = (it.name + " " + it.brand + " " + it.cat + " " + it.material + " " + it.desc + " " + padId(it.id) + " " + it.id).toLowerCase();
+        const hay = (it.name + " " + it.brand + " " + it.cat + " " + it.material + " " + (it.origin || "") + " " + it.desc + " " + padId(it.id) + " " + it.id).toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;
@@ -159,7 +159,7 @@
     const grid = document.getElementById("lookbook-grid");
     grid.innerHTML = list
       .map((it) => {
-        const sub = it.brand ? it.brand : it.material;
+        const sub = [it.brand ? it.brand : it.material, it.origin].filter(Boolean).join(" · ");
         const qtyLabel = it.qty > 1 ? "×" + it.qty : "Qty 1";
         return (
           '<article class="lookbook-item" data-id="' + it.id + '" tabindex="0" role="button">' +
@@ -218,6 +218,7 @@
     const rows = [];
     if (it.brand) rows.push(["Brand", it.brand]);
     rows.push(["Category", it.cat]);
+    if (it.origin) rows.push(["Origin", it.origin]);
     rows.push(["Material", it.materialNote && it.materialNote !== it.material ? it.material + " — " + it.materialNote : it.material]);
     rows.push(["Quantity", String(it.qty)]);
     rows.push(["Notes", it.desc]);
@@ -825,7 +826,7 @@
       if (state.indexCat !== "All" && it.cat !== state.indexCat) return false;
       if (state.indexMat !== "All" && it.material !== state.indexMat) return false;
       if (q) {
-        const hay = (it.name + " " + it.brand + " " + it.cat + " " + it.material + " " + it.desc + " " + it.verifyNote + " " + it.id).toLowerCase();
+        const hay = (it.name + " " + it.brand + " " + it.cat + " " + it.material + " " + (it.origin || "") + " " + it.desc + " " + it.verifyNote + " " + it.id).toLowerCase();
         if (!hay.includes(q)) return false;
       }
       return true;

@@ -515,14 +515,14 @@ window.HOMEWARE_DATA = [
   {
     "id": 21,
     "brand": "",
-    "name": "Colourful chopstick pairs",
+    "name": "Pencil chopsticks (3 pairs)",
     "cat": "Cutlery",
     "material": "Wood & Shell",
-    "materialNote": "Lacquered wood / bamboo (3 pairs)",
+    "materialNote": "Colour-lacquered wood with natural wood tips (3 pairs)",
     "qty": 3,
-    "desc": "Yellow, teal and burgundy chopstick pairs.",
+    "desc": "Yellow, teal and burgundy pencil-style chopstick pairs with natural unpainted wood tips.",
     "verifyNote": "Confirm wood/bamboo vs resin.",
-    "img": "images/item_021.webp",
+    "img": "images/item_021.webp?v=2",
     "roles": [
       "chopsticks"
     ],
@@ -541,6 +541,7 @@ window.HOMEWARE_DATA = [
   {
     "id": 22,
     "brand": "",
+    "origin": "Busan",
     "name": "Dog chopstick rests",
     "cat": "Chopstick rests",
     "material": "Ceramic",
@@ -566,6 +567,7 @@ window.HOMEWARE_DATA = [
   {
     "id": 23,
     "brand": "",
+    "origin": "Sapa",
     "name": "Brown duck chopstick rests",
     "cat": "Chopstick rests",
     "material": "Glass",
@@ -617,6 +619,7 @@ window.HOMEWARE_DATA = [
   {
     "id": 25,
     "brand": "",
+    "origin": "Otaru",
     "name": "Miffy chopstick rests",
     "cat": "Chopstick rests",
     "material": "Wood & Shell",
@@ -643,6 +646,7 @@ window.HOMEWARE_DATA = [
   {
     "id": 26,
     "brand": "",
+    "origin": "Fukuoka",
     "name": "Penguin chopstick rests",
     "cat": "Chopstick rests",
     "material": "Ceramic",
@@ -669,6 +673,7 @@ window.HOMEWARE_DATA = [
   {
     "id": 27,
     "brand": "",
+    "origin": "Venice",
     "name": "Wrapped candy rests",
     "cat": "Chopstick rests",
     "material": "Glass",
@@ -722,6 +727,7 @@ window.HOMEWARE_DATA = [
   {
     "id": 29,
     "brand": "",
+    "origin": "Sapporo",
     "name": "Taiyaki fish rests",
     "cat": "Chopstick rests",
     "material": "Ceramic",
