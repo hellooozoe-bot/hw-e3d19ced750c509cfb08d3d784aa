@@ -411,14 +411,14 @@ window.HOMEWARE_DATA = [
   {
     "id": 17,
     "brand": "Sabre Paris",
-    "name": "Bistrot Chopsticks, Dark Brown",
+    "name": "Bistrot Solid Chopsticks, Chocolate",
     "cat": "Cutlery",
     "material": "Metal",
     "materialNote": "18/10 stainless steel & acrylic (1 pair)",
     "qty": 2,
-    "desc": "Pair of Sabre Paris Bistrot chopsticks (1 pair = 2 sticks) with tapered 18/10 stainless steel shafts and dark wood-grain handles with three silver rivets.",
-    "verifyNote": "Verify exact handle shade (e.g. Teak, Tortoise, or Dark Wood) & confirm qty is 1 pair.",
-    "img": "images/item_017.webp",
+    "desc": "Pair of Sabre Paris Bistrot Solid chopsticks in Chocolate (1 pair = 2 sticks) with tapered 18/10 stainless steel shafts and smooth solid glossy chocolate brown acrylic handles with three silver rivets (paired with the wood-grain dessert set #020).",
+    "verifyNote": "",
+    "img": "images/item_017.webp?v=2",
     "roles": [
       "chopsticks"
     ],
@@ -442,7 +442,7 @@ window.HOMEWARE_DATA = [
     "materialNote": "18/10 stainless steel & acrylic (1 pair)",
     "qty": 2,
     "desc": "Pair of Sabre Paris Bistrot Solid chopsticks (1 pair = 2 sticks) with tapered 18/10 stainless steel shafts and ivory handles with three silver rivets.",
-    "verifyNote": "Confirm qty is 1 pair.",
+    "verifyNote": "",
     "img": "images/item_018.webp",
     "roles": [
       "chopsticks"
