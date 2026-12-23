@@ -416,7 +416,7 @@ window.HOMEWARE_DATA = [
     "material": "Metal",
     "materialNote": "18/10 stainless steel & acrylic (1 pair)",
     "qty": 2,
-    "desc": "Pair of Sabre Paris chopsticks in Chocolate (1 pair = 2 sticks) with tapered 18/10 stainless steel shafts and smooth solid glossy chocolate brown acrylic handles with three silver rivets (paired with the Dark Brown set #020).",
+    "desc": "Pair of Sabre Paris chopsticks in Chocolate (1 pair = 2 sticks) with tapered 18/10 stainless steel shafts and smooth solid glossy dark brown acrylic handles with three silver rivets (paired with the Teak set #020).",
     "verifyNote": "",
     "img": "images/item_017.webp?v=2",
     "roles": [
@@ -436,14 +436,14 @@ window.HOMEWARE_DATA = [
   {
     "id": 18,
     "brand": "Sabre Paris",
-    "name": "Ivory Chopsticks",
+    "name": "Light Kaki Chopsticks",
     "cat": "Cutlery",
     "material": "Metal",
     "materialNote": "18/10 stainless steel & acrylic (1 pair)",
     "qty": 2,
-    "desc": "Pair of Sabre Paris chopsticks in Ivory (1 pair = 2 sticks) with tapered 18/10 stainless steel shafts and ivory handles with three silver rivets.",
+    "desc": "Pair of Sabre Paris chopsticks in Light Kaki / Mastic (1 pair = 2 sticks) with tapered 18/10 stainless steel shafts and muted warm putty-beige handles with three silver rivets.",
     "verifyNote": "",
-    "img": "images/item_018.webp",
+    "img": "images/item_018.webp?v=2",
     "roles": [
       "chopsticks"
     ],
@@ -462,14 +462,14 @@ window.HOMEWARE_DATA = [
   {
     "id": 19,
     "brand": "Sabre Paris",
-    "name": "Ivory Set",
+    "name": "Light Kaki Set",
     "cat": "Cutlery",
     "material": "Metal",
     "materialNote": "18/10 stainless steel & acrylic (1 place setting)",
     "qty": 3,
-    "desc": "Matched Sabre Paris cutlery set (spoon, fork, and knife) in Ivory with three silver rivets and 18/10 stainless steel.",
+    "desc": "Matched Sabre Paris cutlery set (spoon, fork, and knife) in Light Kaki / Mastic (muted warm putty-beige) with three silver rivets and 18/10 stainless steel.",
     "verifyNote": "",
-    "img": "images/item_019.webp",
+    "img": "images/item_019.webp?v=2",
     "roles": [
       "cutlery-set"
     ],
@@ -489,14 +489,14 @@ window.HOMEWARE_DATA = [
   {
     "id": 20,
     "brand": "Sabre Paris",
-    "name": "Dark Brown Set",
+    "name": "Teak Set",
     "cat": "Cutlery",
     "material": "Metal",
     "materialNote": "18/10 stainless steel & acrylic (1 place setting)",
     "qty": 3,
-    "desc": "Matched Sabre Paris cutlery set (spoon, fork, and knife) in dark brown wood-grain with three silver rivets and 18/10 stainless steel.",
-    "verifyNote": "Verify exact handle shade (wood-grain dark brown, e.g. Teak or Tortoise).",
-    "img": "images/item_020.webp",
+    "desc": "Matched Sabre Paris cutlery set (spoon, fork, and knife) in warm honey-tan Teak wood-grain acrylic with three silver rivets and 18/10 stainless steel.",
+    "verifyNote": "",
+    "img": "images/item_020.webp?v=2",
     "roles": [
       "cutlery-set"
     ],
@@ -2152,7 +2152,7 @@ window.HOMEWARE_DATA = [
     "qty": 3,
     "desc": "Matched Sabre Paris cutlery set (spoon, fork, and knife) in Green Fern (glossy olive-moss green acrylic handles with three visible silver rivets, 18/10 stainless steel).",
     "verifyNote": "",
-    "img": "images/item_082.webp?v=2",
+    "img": "images/item_082.webp?v=3",
     "roles": [
       "cutlery-set"
     ],
