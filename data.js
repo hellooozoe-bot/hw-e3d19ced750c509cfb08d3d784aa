@@ -2465,6 +2465,58 @@ window.HOMEWARE_DATA = [
       "korean"
     ],
     "unitCapacity": 2
+  },
+  {
+    "id": 94,
+    "brand": "",
+    "name": "Indigo asanoha rice bowls",
+    "cat": "Bowls",
+    "material": "Ceramic",
+    "materialNote": "Glazed stoneware with raw foot ring",
+    "qty": 2,
+    "desc": "Pair of Japanese-style rice bowls with a white asanoha (hemp-leaf) pattern over deep navy-indigo on the upper half, solid indigo below, raw sandy-tan foot rings, and pale grey-celadon interiors with dark rust-brown rims.",
+    "verifyNote": "",
+    "img": "images/item_094.webp",
+    "roles": [
+      "main-bowl",
+      "soup-bowl"
+    ],
+    "vibes": [
+      "blue-white",
+      "neutral"
+    ],
+    "cuisines": [
+      "japanese",
+      "chinese",
+      "korean"
+    ],
+    "unitCapacity": 2
+  },
+  {
+    "id": 95,
+    "brand": "",
+    "name": "Momiji manju rests",
+    "cat": "Chopstick rests",
+    "material": "Ceramic",
+    "materialNote": "Matte bisque-finish ceramic",
+    "qty": 2,
+    "desc": "Pair of terracotta-tan maple leaf cake (momiji manju) chopstick rests with a painted bitten edge showing white cake and dark red bean filling.",
+    "verifyNote": "",
+    "img": "images/item_095.webp",
+    "roles": [
+      "chopstick-rest"
+    ],
+    "vibes": [
+      "rustic",
+      "character",
+      "neutral"
+    ],
+    "cuisines": [
+      "japanese",
+      "korean",
+      "tea"
+    ],
+    "unitCapacity": 2
   }
 ];
 
