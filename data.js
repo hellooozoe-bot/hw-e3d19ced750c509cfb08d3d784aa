@@ -2518,6 +2518,34 @@ window.HOMEWARE_DATA = [
     ],
     "unitCapacity": 2
   }
+  },
+  {
+    "id": 96,
+    "brand": "",
+    "name": "GeGeGe no Kitarō rests",
+    "cat": "Chopstick rests",
+    "material": "Wood & Shell",
+    "materialNote": "Natural beechwood with etched ink details",
+    "origin": "Sakaiminato",
+    "qty": 2,
+    "desc": "Pair of pale natural wood chopstick rests featuring GeGeGe no Kitarō characters Ittan-momen (flying cloth spirit) and Medama-oyaji (Eyeball Father soaking in a bowl) from Sakaiminato's Mizuki Shigeru Road in Tottori.",
+    "verifyNote": "",
+    "img": "images/item_096.webp",
+    "roles": [
+      "chopstick-rest"
+    ],
+    "vibes": [
+      "character",
+      "neutral",
+      "wood"
+    ],
+    "cuisines": [
+      "japanese",
+      "korean",
+      "tea"
+    ],
+    "unitCapacity": 2
+  }
 ];
 
 window.HOSTING_SETS = [
