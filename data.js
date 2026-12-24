@@ -2517,7 +2517,6 @@ window.HOMEWARE_DATA = [
       "tea"
     ],
     "unitCapacity": 2
-  }
   },
   {
     "id": 96,
