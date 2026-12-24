@@ -2426,12 +2426,38 @@ window.HOMEWARE_DATA = [
     "verifyNote": "",
     "img": "images/item_092.webp",
     "roles": [
-      "rice-bowl",
+      "main-bowl",
       "soup-bowl"
     ],
     "vibes": [
       "blue-white",
       "floral"
+    ],
+    "cuisines": [
+      "japanese",
+      "chinese",
+      "korean"
+    ],
+    "unitCapacity": 2
+  },
+  {
+    "id": 93,
+    "brand": "",
+    "name": "Rust stoneware bowls",
+    "cat": "Bowls",
+    "material": "Ceramic",
+    "materialNote": "Matte-satin glazed stoneware",
+    "qty": 2,
+    "desc": "Pair of deep Japanese-style stoneware bowls in a warm terracotta rust glaze with subtle iron mottling, slightly darkened rims, and exposed pale cream foot rings.",
+    "verifyNote": "",
+    "img": "images/item_093.webp",
+    "roles": [
+      "main-bowl",
+      "soup-bowl"
+    ],
+    "vibes": [
+      "rustic",
+      "neutral"
     ],
     "cuisines": [
       "japanese",
