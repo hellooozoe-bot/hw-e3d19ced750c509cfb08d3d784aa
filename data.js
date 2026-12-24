@@ -2572,6 +2572,34 @@ window.HOMEWARE_DATA = [
     ],
     "unitCapacity": 2
   }
+,
+  {
+    "id": 98,
+    "brand": "",
+    "name": "Indigo eggplant rests",
+    "cat": "Chopstick rests",
+    "material": "Ceramic",
+    "materialNote": "Glossy reactive-glazed ceramic",
+    "qty": 2,
+    "desc": "Pair of glossy Japanese ceramic eggplant (nasu) chopstick rests in mottled deep indigo-cobalt blue glaze with dark brownish-olive charcoal calyxes and stems.",
+    "verifyNote": "",
+    "img": "images/item_098.webp",
+    "roles": [
+      "chopstick-rest"
+    ],
+    "vibes": [
+      "blue-white",
+      "rustic",
+      "character"
+    ],
+    "cuisines": [
+      "japanese",
+      "korean",
+      "chinese",
+      "tea"
+    ],
+    "unitCapacity": 2
+  }
 ];
 
 window.HOSTING_SETS = [
