@@ -2545,6 +2545,33 @@ window.HOMEWARE_DATA = [
     ],
     "unitCapacity": 2
   }
+,
+  {
+    "id": 97,
+    "brand": "",
+    "name": "Two-tone leaf rests",
+    "cat": "Chopstick rests",
+    "material": "Ceramic",
+    "materialNote": "Hand-carved ash-glazed stoneware",
+    "qty": 2,
+    "desc": "Pair of carved stoneware leaf chopstick rests with curved notches — one dipped in pale smoky blue-grey ash glaze over dark umber-brown clay, and one in mottled olive-charcoal glaze over terracotta-rust clay.",
+    "verifyNote": "",
+    "img": "images/item_097.webp",
+    "roles": [
+      "chopstick-rest"
+    ],
+    "vibes": [
+      "rustic",
+      "neutral"
+    ],
+    "cuisines": [
+      "japanese",
+      "korean",
+      "chinese",
+      "tea"
+    ],
+    "unitCapacity": 2
+  }
 ];
 
 window.HOSTING_SETS = [
