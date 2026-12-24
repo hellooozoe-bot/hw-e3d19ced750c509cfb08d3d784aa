@@ -2413,6 +2413,32 @@ window.HOMEWARE_DATA = [
       "korean"
     ],
     "unitCapacity": 1
+  },
+  {
+    "id": 92,
+    "brand": "",
+    "name": "Indigo blossom rice bowls",
+    "cat": "Bowls",
+    "material": "Ceramic",
+    "materialNote": "Glazed porcelain/ceramic",
+    "qty": 2,
+    "desc": "Pair of Japanese-style rice bowls with a mottled deep indigo exterior painted with white and pale cream blossoms, a terracotta-striped foot ring, and a pale white interior with a smoky blue floral accent and thin dark rim.",
+    "verifyNote": "",
+    "img": "images/item_092.webp",
+    "roles": [
+      "rice-bowl",
+      "soup-bowl"
+    ],
+    "vibes": [
+      "blue-white",
+      "floral"
+    ],
+    "cuisines": [
+      "japanese",
+      "chinese",
+      "korean"
+    ],
+    "unitCapacity": 2
   }
 ];
 
